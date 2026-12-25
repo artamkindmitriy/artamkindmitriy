@@ -15,6 +15,7 @@
 ### 🧪 QA & Тестирование
 * **[intern-demoshopping-qa](https://github.com/artamkindmitriy/intern-demoshopping-qa)** – Тестирование интернет-магазина:
   * Проведено функциональное тестирование ключевых пользовательских сценариев.
+  * Проведено GUI тестирование корзины. Использовал инструменты PixelPerfect и Figma.
  
 * **[gora-birthday-bot](https://github.com/artamkindmitriy/gora-birthday-bot)** – Тестирование собственного Telegram-бота "Жора":
   * Проведено функциональное тестирование ключевых пользовательских сценариев.
