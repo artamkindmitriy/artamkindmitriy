@@ -67,5 +67,5 @@
 * **Язык:** Python
 * **QA & Backend:** Работа с REST API, Postman
 * **Базы данных:** SQL (SQLite)
-* **Инструменты:** Git, Docker
+* **Инструменты:** Git, Docker, Chrome DevTools, Figma
 * **Frontend:** HTML, CSS, JavaScript
